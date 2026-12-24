@@ -13,6 +13,7 @@ services:
   hello-world-ai:
     image: node:22-alpine
     container_name: hello-world-ai
+    mem_limit: 3g
     working_dir: /app
     ports:
       - "3000:3000"
